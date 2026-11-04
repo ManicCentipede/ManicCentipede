@@ -9,7 +9,7 @@ $\color{#b55151}\text{GH used for PonyTown}$
 
 $\color{#b55151}\text{W2I if unresponsive; I'm probably off-tab or AFK.}$
 
-$\color{#b55151}\text{STOP FUCKING COPYING ME U ASSHOLES GET CREATIVE FOR FUCKS SAKE.}$
+$\color{#b55151}\text{Sign my ata/straw ok? thanks}$
 
 </details>
 
@@ -23,7 +23,7 @@ $\color{#b55151}\text{STOP FUCKING COPYING ME U ASSHOLES GET CREATIVE FOR FUCKS 
 
 <summary>$\color{#b55151}\text{About}$</summary>
 
-$\color{#b55151}\text{Heyy! I'm Centi (/Jane/Nina), nice to meet you! ) Make sure to check out my Strawpage for Info!}$
+$\color{#b55151}\text{Heyy! I'm Centi, nice to meet you! ) Make sure to check out my Strawpage for more about me!}$
 
 $\color{#b55151}\text{As a Fictionkin of quite a few characters, I'm not tolerant towards doubles.}$
 
