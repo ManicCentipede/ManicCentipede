@@ -9,7 +9,7 @@ $\color{#b55151}\text{GH used for PonyTown}$
 
 $\color{#b55151}\text{W2I if unresponsive; I'm probably off-tab or AFK.}$
 
-$\color{#b55151}\text{Sign my ata/straw ok? thanks}$
+$\color{#b55151}\text{I love when people int via straw/ata/tumblr with asks/reqs/drawings/etc!!}$
 
 </details>
 
