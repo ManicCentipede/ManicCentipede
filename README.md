@@ -37,5 +37,6 @@ $\color{#6c212b}\text{I block freely and curate my space however I see fit.}$
 [![*ATA](https://img.shields.io/badge/*ATABOOK-6c212b?style=for-the-badge)](https://maniccentipede.atabook.org)***
 </div>
 
-
+<summary>$\color{#6c212b}\text{Awards}$</summary>
+<a href="https://github.com/creepy-town-hall">ㅤ♡</a>
 
