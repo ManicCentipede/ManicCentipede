@@ -9,9 +9,9 @@ $\color{#6c212b}\text{GH used for PonyTown}$
 
 $\color{#6c212b}\text{W2I if unresponsive; I'm probably off-tab or AFK.}$
 
-$\color{#6c212b}\text{I love when people int via straw/ata/tumblr with asks/reqs/drawings/etc!!}$
-
 </details>
+
+<img src=https://i.ibb.co/PvJb9Sq9/image-1.png>
 
 ***_<p align="center">![](https://komarev.com/ghpvc/?username=ManicCentipede&style=plastic&color=6c212b&abbreviated=true&label=⚠+Centipedes+Collected+⚠&?format=long&?labelColor=C290F7)_***
 
