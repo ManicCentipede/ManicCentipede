@@ -9,7 +9,7 @@ $\color{#6c212b}\text{GH used for PonyTown}$
 
 $\color{#6c212b}\text{W2I if unresponsive; I'm probably off-tab or AFK.}$
 
-$\color{#6c212b}\text{ENG/DE/RU. ENG preferred.}$
+$\color{#6c212b}\text{ENG/DE/RUS. ENG preferred.}$
 
 </details>
 
