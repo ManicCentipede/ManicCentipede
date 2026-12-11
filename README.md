@@ -27,7 +27,7 @@ $\color{#6c212b}\text{HEYA!! I'm Centi, nice to meet you!1!1 Make sure to check 
 
 $\color{#6c212b}\text{As a Fictionkin of quite a few characters, I'm not tolerant towards doubles. >n<}$
 
-$\color{#6c212b}\text{I block freely and curate my space however I see fit. :P}$
+$\color{#6c212b}\text{I block freely and curate my space however I see fit.}$
 
 </details>
 
