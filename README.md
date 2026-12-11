@@ -39,4 +39,6 @@ $\color{#6c212b}\text{I block freely and curate my space however I see fit.}$
 
 <details>
 <summary>$\color{#6c212b}\text{Awards}$</summary>
-<a href="https://github.com/PonyTown-collective">ㅤ♡</a>
+<a href="https://github.com/PonyTown-collective">ㅤPTC ♡</a>
+
+$\color{#6c212b}\text{YAYAYAYA!! X3}$
