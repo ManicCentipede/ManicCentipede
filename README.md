@@ -13,8 +13,6 @@ $\color{#6c212b}\text{ENG/DE/RUS. ENG preferred.}$
 
 </details>
 
-<img src=https://i.ibb.co/PvJb9Sq9/image-1.png>
-
 ***_<p align="center">![](https://komarev.com/ghpvc/?username=ManicCentipede&style=plastic&color=6c212b&abbreviated=true&label=⚠+Centipedes+Collected+⚠&?format=long&?labelColor=C290F7)_***
 
 <div align="center">
