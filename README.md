@@ -23,11 +23,11 @@ $\color{#6c212b}\text{ENG/DE/RUS. ENG preferred.}$
 
 <summary>$\color{#6c212b}\text{About}$</summary>
 
-$\color{#6c212b}\text{Heyy! I'm Centi, nice to meet you! ) Make sure to check out my Strawpage for more about me!}$
+$\color{#6c212b}\text{HEYA!! I'm Centi, nice to meet you!1!1! >_< Make sure to check out my Strawpage for more about me!!}$
 
-$\color{#6c212b}\text{As a Fictionkin of quite a few characters, I'm not tolerant towards doubles.}$
+$\color{#6c212b}\text{As a Fictionkin of quite a few characters, I'm not tolerant towards doubles. >n<}$
 
-$\color{#6c212b}\text{I block freely and curate my space however I see fit.}$
+$\color{#6c212b}\text{I block freely and curate my space however I see fit. :P}$
 
 </details>
 
